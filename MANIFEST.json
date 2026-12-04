@@ -1,0 +1,40 @@
+{
+  "release_id": "AET-MECH-001",
+  "publisher": "AETERNAE AI Research LLC",
+  "prepared": "2026-12-04",
+  "files": [
+    {
+      "title": "Family capability matrix",
+      "file": "plates/atom_titan_family_blueprint_matrix.png",
+      "sha256": "2a1b68dafc18b79ec74547b2d1803c86700ec347bfe9ce3ea6cdaa45aee24f4d"
+    },
+    {
+      "title": "M04 Ranger",
+      "file": "plates/atom_m04_ranger_engineering_blueprint.png",
+      "sha256": "cf9fd30474a00c9e6438181c32f19bba2d7d4b2ca0f6f77e20aeb4c26fcf2fd5"
+    },
+    {
+      "title": "L06 Atlas",
+      "file": "plates/atom_l06_atlas_engineering_blueprint.png",
+      "sha256": "ecd6c6e9510a62cbcd8497a48632178a837ae84aee1906a7a28717d1ecb2083f"
+    },
+    {
+      "title": "G08 Titan",
+      "file": "plates/atom_g08_titan_engineering_blueprint.png",
+      "sha256": "d9aed9e5a289264316b28c873142620e546223fca6b177baed3992881225b1a1"
+    },
+    {
+      "title": "X12 Colossus",
+      "file": "plates/atom_x12_colossus_engineering_blueprint.png",
+      "sha256": "fb0fd5e9c08300c717bb49935a0768539ca035819f3e70463b5002ddd4d10b8c"
+    },
+    {
+      "file": "AETERNAE-ATOM-Titan-Family.pdf",
+      "sha256": "749c67d10e0b9eca79611c3c1b44f96db4d2a3399d197327fc2a1cf87aa008a3"
+    },
+    {
+      "file": "README.md",
+      "sha256": "b51c4a514a0798ce5641c0ab621561d40626720f4a5b34ce2ae0783f5b86e9e7"
+    }
+  ]
+}
